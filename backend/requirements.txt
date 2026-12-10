@@ -1,0 +1,2 @@
+# Add the backend framework and dependencies selected by your team.
+# Example for FastAPI: fastapi and uvicorn[standard]
